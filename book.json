@@ -1,4 +1,9 @@
 {
   "title": "Security Writeups",
-  "description": "HTB / VulnLab writeups and notes"
+  "description": "HTB / VulnLab writeups and notes",
+  "pluginsConfig": {
+    "fontsettings": {
+      "theme": "night"
+    }
+  }
 }
