@@ -1,0 +1,5 @@
+{
+  "title": "Security Writeups",
+  "description": "HTB / VulnLab writeups and notes",
+  "plugins": ["-lunr", "-search", "search-pro"]
+}
