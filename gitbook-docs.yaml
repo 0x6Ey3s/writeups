@@ -1,0 +1,10 @@
+site:
+  title: Security Writeups
+  structure:
+    - type: space
+      key: space-writeups
+      title: Writeups
+      path: writeups
+      default: true
+      content:
+        directory: .
