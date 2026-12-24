@@ -1,4 +1,4 @@
-# 👋 Welcome
+# W3lcome!!
 
 This is my collection of cybersecurity writeups — Hack The Box machines & Pro Labs, VulnLab, and assorted notes on techniques I pick up along the way.
 
